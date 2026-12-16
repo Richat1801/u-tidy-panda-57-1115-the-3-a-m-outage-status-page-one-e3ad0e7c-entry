@@ -1,5 +1,11 @@
 # The 3 A.M. Outage Status Page: One Calm Line
 
+![make.fun](https://make.fun/badge/u-tidy-panda-57-1115-the-3-a-m-outage-status-page-one-e3ad0e7c.svg)
+![rank](https://make.fun/badge/u-tidy-panda-57-1115-the-3-a-m-outage-status-page-one-e3ad0e7c/Richat1801/u-tidy-panda-57-1115-the-3-a-m-outage-status-page-one-e3ad0e7c-entry/rank.svg)
+![reward](https://make.fun/badge/u-tidy-panda-57-1115-the-3-a-m-outage-status-page-one-e3ad0e7c/Richat1801/u-tidy-panda-57-1115-the-3-a-m-outage-status-page-one-e3ad0e7c-entry/reward.svg)
+
+[Bounty page](https://make.fun/bounty/u-tidy-panda-57-1115-the-3-a-m-outage-status-page-one-e3ad0e7c)
+
 ![Node](https://img.shields.io/badge/Node-22-339933?logo=node.js&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-main.ts-3178C6?logo=typescript&logoColor=white)
 ![License](https://img.shields.io/badge/License-MIT-yellow.svg)
